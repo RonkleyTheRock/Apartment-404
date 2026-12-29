@@ -31,7 +31,7 @@ Pre-production and early gameplay prototyping.
 ## Studio Resources
 
 - Discord: Dihcord server
-- Trello: [Pending](https://trello.com/invite/b/6b34323ff21c368ef10f35a0/ATTI9c8ff759888430259d54da1190a698b226D95408/apartment-404-production)
+- Trello: https://trello.com/invite/b/6b34323ff21c368ef10f35a0/ATTI9c8ff759888430259d54da1190a698b226D95408/apartment-404-production
 - Google Drive: Pending
 - Miro: Pending
 
