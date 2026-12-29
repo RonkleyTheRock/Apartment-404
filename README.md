@@ -4,7 +4,7 @@ Apartment 404 is an independent 2D supernatural extraction
 roguelike metroidvania developed using Godot and GDScript.
 
 ## Development Status
-## DEVCLOPMENT
+
 Pre-production and early gameplay prototyping.
 
 ## Development Team
@@ -12,7 +12,7 @@ Pre-production and early gameplay prototyping.
 - Ronkley — Project Lead, Programming & Narrative
 - Nemit — Programming, Music & Audio
 - Tae — Programming
-- Lily — Art & Animation
+- Lili — Art & Animation
 
 ## Technology
 
