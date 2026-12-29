@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://1ha3g1qnqkso"]
+
+[node name="TestRoom" type="Node2D" unique_id=691844491]
+
+[node name="Label" type="Label" parent="." unique_id=2054238219]
+offset_left = 429.0
+offset_top = 151.0
+offset_right = 772.0
+offset_bottom = 213.0
+text = "                         Apartment 404
+           Development Environment v0.1"
